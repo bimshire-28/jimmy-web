@@ -3,6 +3,6 @@
     "builder": "NIXPACKS"
   },
   "deploy": {
-    "startCommand": "node -e \"const h=require('http'),f=require('fs'),p=require('path');h.createServer((req,res)=>{res.writeHead(200,{'Content-Type':'text/html'});res.end(f.readFileSync(p.join(__dirname,'index.html')));}).listen(3000);\""
+    "startCommand": "npm start"
   }
 }
